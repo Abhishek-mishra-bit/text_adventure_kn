@@ -1,0 +1,61 @@
+{
+    "rooms": [
+        {
+            "name": "Entrance",
+            "description": "You are at the entrance of a spooky mansion. The door is open, and a chilling wind blows from within. Behind you, the exit is locked tight.",
+            "exits": { "north": "Main Hall" }
+        },
+        {
+            "name": "Main Hall",
+            "description": "You are in a grand main hall with a dusty chandelier hanging overhead. There are doors to the north, east, and south. A shiny object rests on a small table.",
+            "exits": { "north": "Library", "south": "Entrance", "east": "Kitchen" }
+        },
+        {
+            "name": "Kitchen",
+            "description": "A grimy kitchen with cobwebs everywhere. The smell is... questionable. There's a door to the west and stairs going down.",
+            "exits": { "west": "Main Hall", "down": "Cellar" }
+        },
+        {
+            "name": "Cellar",
+            "description": "A dark, damp cellar. Water drips from the ceiling. You see a strange glowing mushroom and stairs going up.",
+            "exits": { "up": "Kitchen" }
+        },
+        {
+            "name": "Library",
+            "description": "You are in a dusty library filled with ancient books. A locked door is to the west, and an ornate door stands to the east.",
+            "exits": { "south": "Main Hall", "west": "Secret Room", "east": "Oracles Chamber" }
+        },
+        {
+            "name": "Oracles Chamber",
+            "description": "You enter a circular room with a high ceiling. In the center, a mysterious Oracle floats, humming a tune. \nThey look at you and say: \"I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?\"\n(You can `answer` the riddle.)",
+            "exits": { "west": "Library" }
+        },
+        {
+            "name": "Secret Room",
+            "description": "You found a secret room! There is a treasure chest here and a mysterious portal glowing in the corner.",
+            "exits": { "east": "Library", "portal": "Freedom" }
+        },
+        {
+            "name": "Freedom",
+            "description": "You step through the portal and find yourself outside! The sun is shining, birds are singing. You've escaped the mansion! Congratulations!",
+            "exits": {}
+        }
+    ],
+    "items": [
+        {
+            "name": "key",
+            "description": "A small, shiny key. It looks important.",
+            "room": "Main Hall"
+        },
+        {
+            "name": "mushroom",
+            "description": "A glowing mushroom. It pulses with an eerie light.",
+            "room": "Cellar"
+        },
+        {
+            "name": "treasure",
+            "description": "A chest full of gold! This must be worth a fortune.",
+            "room": "Secret Room"
+        }
+    ]
+}

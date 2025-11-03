@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Adventure KN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header id="game-header">
+            <div class="header-content">
+                <div>
+                    <h1>🏚️ Text Adventure KN</h1>
+                    <p>Escape the Mysterious Mansion</p>
+                </div>
+                <div class="user-info">
+                    <span id="user-name"></span>
+                    <button id="logout-btn" class="btn-logout">Logout</button>
+                </div>
+            </div>
+        </header>
+        <div class="game-content-wrapper">
+            <div id="main-content">
+                <div id="game-output"></div>
+                <div id="input-container">
+                    <input type="text" id="command-input" placeholder=">> Enter your command (type 'help' for commands)">
+                    <button id="submit-command">Submit</button>
+                </div>
+            </div>
+            <div id="sidebar">
+                <div id="room-info">
+                    <h3>📍 Current Room</h3>
+                    <p id="room-name" class="room-name"></p>
+                    <div id="exits-container">
+                        <h4>Available Exits:</h4>
+                        <p id="room-exits"></p>
+                    </div>
+                    <div id="items-container">
+                        <h4>Items Here:</h4>
+                        <p id="room-items"></p>
+                    </div>
+                </div>
+                <div id="inventory">
+                    <h3>🎒 Inventory</h3>
+                    <ul id="inventory-list"></ul>
+                </div>
+                <div id="room-creator">
+                    <h3>🏗️ Create Room</h3>
+                    <button id="create-room-btn" class="btn-create">Create Custom Room</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Room Creation Modal -->
+    <div id="room-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Create Custom Room</h2>
+            <form id="room-form">
+                <div class="form-group">
+                    <label for="room-name">Room Name</label>
+                    <input type="text" id="room-nameee" placeholder="e.g., Haunted Attic" required>
+                </div>
+                <div class="form-group">
+                    <label for="room-description">Description</label>
+                    <textarea id="room-description" placeholder="Describe your room..." rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Exits (Optional)</label>
+                    <div class="exits-grid">
+                        <input type="text" id="exit-north" placeholder="North exit room">
+                        <input type="text" id="exit-south" placeholder="South exit room">
+                        <input type="text" id="exit-east" placeholder="East exit room">
+                        <input type="text" id="exit-west" placeholder="West exit room">
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Create Room</button>
+                <p class="message" id="room-message"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
